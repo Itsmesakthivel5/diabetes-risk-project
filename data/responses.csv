@@ -1,0 +1,11 @@
+Age group,Gender,Height (in cm),Weight (in kg),Daily physical activity,Sitting hours,Sleep hours,Energy level,Outside food frequency,Sugar intake frequency,Stress level,Symptoms,Family history,Last health checkup
+18–25,Male,170,68,Moderately active,4–6,7–8,Moderate,1–2 times per week,Occasionally,Sometimes,None of the above,No,Within 1 year
+22–25,Female,160,55,Very active,Less than 4,7–8,High,Rarely,Rarely,Rarely,None of the above,No,Within 1 year
+26–35,Male,175,85,Lightly active,6–8,5–6,Low,3–5 times per week,Frequently,Often,Frequent urination;Fatigue,Yes,1–3 years ago
+36–45,Female,158,72,Lightly active,6–8,5–6,Low,3–5 times per week,Frequently,Often,Excessive thirst;Fatigue,Yes,More than 3 years ago
+46–55,Male,165,78,Not active,More than 8,5–6,Low,Almost daily,Almost daily,Almost always,Blurred vision;Slow healing,Yes,More than 3 years ago
+56–65,Female,150,70,Not active,More than 8,Less than 5,Low,Almost daily,Almost daily,Almost always,Frequent urination;Excessive thirst,Yes,Never
+66+,Male,168,74,Moderately active,4–6,7–8,Moderate,1–2 times per week,Occasionally,Sometimes,None of the above,No,1–3 years ago
+18–25,Female,162,60,Moderately active,4–6,7–8,Moderate,1–2 times per week,Occasionally,Sometimes,None of the above,No,Within 1 year
+26–35,Female,155,68,Lightly active,6–8,5–6,Low,3–5 times per week,Frequently,Often,Fatigue,No,1–3 years ago
+36–45,Male,172,90,Not active,More than 8,5–6,Low,Almost daily,Almost daily,Almost always,Frequent urination;Blurred vision,Yes,More than 3 years ago
